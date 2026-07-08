@@ -72,4 +72,5 @@ RackHead Security is an early-stage open-source project. We are building in publ
 
 ## Contact
 
-Project contact channels are not finalized yet. For now, use GitHub issues for repository-specific discussion.
+Email: rackheadsec@proton.me
+Or X: https://x.com/rackheadsec
