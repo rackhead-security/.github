@@ -74,3 +74,4 @@ RackHead Security is an early-stage open-source project. We are building in publ
 
 Email: rackheadsec@proton.me
 Or X: https://x.com/rackheadsec
+Discord Channel: https://discord.gg/aSugyJsGS
